@@ -1,0 +1,368 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;600&display=swap');
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f7f4f4;
+    color: #333333;
+}
+
+a {
+    text-decoration: none; 
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 70px;
+    background-color: #f4f0f0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+  
+}
+
+.redes-header { 
+    flex: 1;
+    display: flex; 
+    gap: 15px; 
+    align-items: center; 
+}
+
+
+.logo-header { 
+    flex: 1;
+    text-align: center; 
+}
+
+.menu-header { 
+    flex: 1;
+    display: flex; 
+    justify-content: flex-end; 
+}
+
+.redes-header img {
+    height: 25px;
+    width: auto;
+}
+
+.menu-header img {
+    max-width: 35px;   
+}
+
+.logo-header img {
+    max-width: 220px;
+}
+
+main {
+    padding-top: 70px;
+}
+
+#inicio-marcas {
+    background-image: url("../img/imagen-de-fondo.webp");
+    background-size: cover;
+    background-position: center;
+    padding: 60px 140px;
+    text-align: center;
+    min-height: 800px;
+}
+
+#inicio-marcas h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 37.5px;
+    font-weight: normal;
+    letter-spacing: 4px;
+    color: #222;
+    margin-bottom: 40px;
+}
+
+#contenedor-marcas {
+    display: grid;
+    grid-template-columns: 320px 320px 320px;
+    gap: 20px;
+    width: 1000px;
+    margin: 0 auto;
+}
+#contenedor-marcas a {
+    border: 3px solid rgba(255, 255, 255, 0.4);
+    border-radius: 12px;
+    padding: 50px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0px 8px 24px rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+#contenedor-marcas a:hover {
+    background-color: rgba(255, 255, 255, 0.3);
+    box-shadow: 0px 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+#contenedor-marcas img {
+    max-width: 150px;
+    max-height: 300px;
+    object-fit: contain;
+}
+
+.scroll-nosotros {
+    margin-top: 50px;
+}
+
+.scroll-nosotros img {
+    max-width: 40px;
+}
+
+#nosotros {
+    padding: 60px 140px;
+    background-color: #f7f3f3;
+    background-image: url("../img/fondo-nosotros.webp");
+    background-position: center right;
+    background-size: cover;
+}
+
+.contenedor-nosotros {
+    display: flex;
+    gap: 40px;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.texto-nosotros, .imagen-nosotros {
+    width: 480px;
+}
+
+.imagen-nosotros img {
+    max-width: 600px;
+    border-radius: 4px;
+    box-shadow: 40px 40px 0px rgb(87, 101, 90); 
+    margin-bottom: 20px;
+    margin-right: 20px;
+}
+
+#vision-noticias {
+    background-color: #8cb0ba;
+    padding: 80px 140px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.cabecera-fundacion {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.cabecera-fundacion img {
+    max-width: 300px;
+}
+
+.grilla-vision-noticias {
+    display: flex;
+    gap: 30px;
+    width: 1000px;
+    justify-content: center;
+}
+
+.bloque-vision-oscuro {
+    background-color: #28373c;
+    width: 485px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: rgb(248, 244, 244);
+    padding: 50px 20px;
+    min-height: 350px;
+    text-align: center;
+}
+
+.icono-mira {
+    width: 80px; 
+    margin-bottom: 20px;
+}
+
+.bloque-vision-oscuro h3 {
+    color: rgb(245, 241, 241);
+    font-weight: 300;
+    font-size: 40px;
+    margin: 0;
+}
+
+.bloque-noticias-imagen {
+    width: 485px;
+    position: relative;
+    min-height: 350px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding-bottom: 40px;
+}
+
+.bloque-noticias-imagen .img-fondo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 485px;
+    height: 350px;
+    object-fit: cover;
+}
+
+
+
+.contenido-noticia {
+    position: relative;
+    z-index: 3;
+    text-align: center;
+    color: rgb(247, 243, 243);
+}
+
+.etiqueta-noticia {
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: lowercase;
+}
+
+.contenido-noticia h4 {
+    color: rgb(249, 246, 246);
+    font-weight: 300;
+    font-size: 28px;
+    margin: 5px 0 0 0;
+}
+
+#contacto {
+    background-color: #2b3638;
+    padding: 80px 140px;
+    color: #f7f4f4;
+}
+
+.columnas-contacto {
+    display: flex;
+    gap: 40px;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.info-contacto, .formulario-contacto {
+    width: 480px;
+}
+
+.info-contacto h2 {
+    font-family: 'Raleway', sans-serif;
+    font-size: 45px;
+    font-weight: 300;
+    margin-bottom: 20px;
+    color: #f8f4f4;
+}
+
+.datos-contacto {
+    list-style: none;
+    padding: 0;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 24px;
+    letter-spacing: 1px;
+}
+
+.linea-contacto {
+    border: none;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    margin: 25px 0;
+}
+
+.redes-contacto {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 30px;
+}
+
+.redes-contacto img {
+    width: 32px;
+    border-radius: 16px;
+}
+
+.mapa-contacto img {
+    max-width: 480px;
+    border-radius: 4px;
+}
+
+form { 
+    display: flex; 
+    flex-direction: column; 
+    gap: 15px; 
+    width: 480px;
+}
+
+.grupo-input {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.grupo-input label {
+    font-size: 13px;
+    color: #f7f3f3;
+}
+
+form input, form textarea { 
+    width: 480px;
+    padding: 10px 12px; 
+    border: none; 
+    background-color: #313e40;
+    color: #f8f4f4;
+    border-radius: 2px;
+}
+
+
+.btn-enviar { 
+    background-color: #8cb0ba;
+    color: #f8f4f4; 
+    padding: 12px 30px; 
+    border: none; 
+    cursor: pointer; 
+    font-size: 16px;
+    border-radius: 4px;
+    align-self: flex-start;
+    margin-top: 5px;
+}
+
+.btn-enviar:hover {
+    background-color: #7a9ba5;
+}
+
+.enlace-trabajo {
+    width: 1000px;
+    margin: 50px auto 0 auto;
+    background-color: #8cb0ba;
+    border-radius: 6px;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.enlace-trabajo a {
+    color: #f8f3f3;
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer { 
+    background: #28373c; 
+    padding: 40px; 
+    text-align: center; 
+    color: #888; 
+    font-size: 12px; 
+}
+
+.redes-footer img { 
+    max-width: 25px; 
+    margin: 10px; 
+}
